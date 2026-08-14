@@ -1,0 +1,36 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>CasesNotify</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <div id="container">
+    <strong>Entrar no CasesNotify</strong>
+
+    <ion-item>
+      <ion-input
+        label="Usuário ou e-mail"
+        labelPlacement="floating"
+        autocomplete="username"
+        [(ngModel)]="username">
+      </ion-input>
+    </ion-item>
+
+    <ion-item>
+      <ion-input
+        label="Senha"
+        labelPlacement="floating"
+        type="password"
+        autocomplete="current-password"
+        [(ngModel)]="password">
+      </ion-input>
+    </ion-item>
+
+    <ion-button expand="block" (click)="login()" [disabled]="loading">
+      {{ loading ? 'Entrando...' : 'Entrar' }}
+    </ion-button>
+
+    <p [class.error]="hasError">{{ statusMessage }}</p>
+  </div>
+</ion-content>

@@ -1,0 +1,7 @@
+{
+  "name": "casesnotify",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
